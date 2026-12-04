@@ -5,47 +5,47 @@
   "metrics": {
     "1": {
       "k": 1,
-      "days": 29,
-      "selected": 29,
-      "hits": 10,
-      "precision": 0.3448275862068966,
-      "baseline_rate": 0.2777777777777778,
-      "lift": 1.2413793103448276,
-      "day_hit_days": 10,
-      "day_hit_rate": 0.3448275862068966
+      "days": 30,
+      "selected": 30,
+      "hits": 11,
+      "precision": 0.36666666666666664,
+      "baseline_rate": 0.0967741935483871,
+      "lift": 3.7888888888888888,
+      "day_hit_days": 11,
+      "day_hit_rate": 0.36666666666666664
     },
     "3": {
       "k": 3,
-      "days": 29,
-      "selected": 87,
-      "hits": 21,
-      "precision": 0.2413793103448276,
-      "baseline_rate": 0.2777777777777778,
-      "lift": 0.8689655172413793,
-      "day_hit_days": 15,
-      "day_hit_rate": 0.5172413793103449
+      "days": 30,
+      "selected": 90,
+      "hits": 22,
+      "precision": 0.24444444444444444,
+      "baseline_rate": 0.0967741935483871,
+      "lift": 2.525925925925926,
+      "day_hit_days": 16,
+      "day_hit_rate": 0.5333333333333333
     },
     "6": {
       "k": 6,
-      "days": 29,
-      "selected": 174,
-      "hits": 39,
-      "precision": 0.22413793103448276,
-      "baseline_rate": 0.2777777777777778,
-      "lift": 0.8068965517241379,
-      "day_hit_days": 21,
-      "day_hit_rate": 0.7241379310344828
+      "days": 30,
+      "selected": 180,
+      "hits": 40,
+      "precision": 0.2222222222222222,
+      "baseline_rate": 0.0967741935483871,
+      "lift": 2.2962962962962963,
+      "day_hit_days": 22,
+      "day_hit_rate": 0.7333333333333333
     },
     "10": {
       "k": 10,
-      "days": 29,
-      "selected": 290,
-      "hits": 64,
-      "precision": 0.2206896551724138,
-      "baseline_rate": 0.2777777777777778,
-      "lift": 0.7944827586206896,
-      "day_hit_days": 27,
-      "day_hit_rate": 0.9310344827586207
+      "days": 30,
+      "selected": 300,
+      "hits": 65,
+      "precision": 0.21666666666666667,
+      "baseline_rate": 0.0967741935483871,
+      "lift": 2.238888888888889,
+      "day_hit_days": 28,
+      "day_hit_rate": 0.9333333333333333
     }
   }
 }
