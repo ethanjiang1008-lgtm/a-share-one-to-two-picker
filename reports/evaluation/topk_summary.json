@@ -5,47 +5,47 @@
   "metrics": {
     "1": {
       "k": 1,
-      "days": 31,
-      "selected": 31,
+      "days": 32,
+      "selected": 32,
       "hits": 12,
-      "precision": 0.3870967741935484,
-      "baseline_rate": 0.2,
-      "lift": 1.9354838709677418,
+      "precision": 0.375,
+      "baseline_rate": 0.2222222222222222,
+      "lift": 1.6875,
       "day_hit_days": 12,
-      "day_hit_rate": 0.3870967741935484
+      "day_hit_rate": 0.375
     },
     "3": {
       "k": 3,
-      "days": 31,
-      "selected": 93,
+      "days": 32,
+      "selected": 96,
       "hits": 24,
-      "precision": 0.25806451612903225,
-      "baseline_rate": 0.2,
-      "lift": 1.2903225806451613,
+      "precision": 0.25,
+      "baseline_rate": 0.2222222222222222,
+      "lift": 1.125,
       "day_hit_days": 17,
-      "day_hit_rate": 0.5483870967741935
+      "day_hit_rate": 0.53125
     },
     "6": {
       "k": 6,
-      "days": 31,
-      "selected": 186,
+      "days": 32,
+      "selected": 192,
       "hits": 42,
-      "precision": 0.22580645161290322,
-      "baseline_rate": 0.2,
-      "lift": 1.129032258064516,
+      "precision": 0.21875,
+      "baseline_rate": 0.2222222222222222,
+      "lift": 0.984375,
       "day_hit_days": 23,
-      "day_hit_rate": 0.7419354838709677
+      "day_hit_rate": 0.71875
     },
     "10": {
       "k": 10,
-      "days": 31,
-      "selected": 310,
-      "hits": 68,
-      "precision": 0.21935483870967742,
-      "baseline_rate": 0.2,
-      "lift": 1.096774193548387,
-      "day_hit_days": 29,
-      "day_hit_rate": 0.9354838709677419
+      "days": 32,
+      "selected": 320,
+      "hits": 69,
+      "precision": 0.215625,
+      "baseline_rate": 0.2222222222222222,
+      "lift": 0.9703125000000001,
+      "day_hit_days": 30,
+      "day_hit_rate": 0.9375
     }
   }
 }
